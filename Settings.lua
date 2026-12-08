@@ -1186,6 +1186,13 @@ function _M.WQT_SettingsFrameMixin:Init()
 		-- 	AddSection(ChangelogSections.Fixes, { });
 		-- end
 
+		do -- 12.1.06
+			StartVersionCategory("12.1.06");
+			AddSection(ChangelogSections.Intro, {
+				"Update for patch 12.1.7";
+			});
+		end
+
 		do -- 12.1.05
 			StartVersionCategory("12.1.05");
 			AddSection(ChangelogSections.Intro, {

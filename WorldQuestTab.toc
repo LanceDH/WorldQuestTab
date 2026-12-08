@@ -1,9 +1,9 @@
-﻿## Interface: 120105
+﻿## Interface: 120107
 ## Title: World Quest Tab
 ## Notes: Creates a new quest tab to keep track of world quests.
 ## IconAtlas: Worldquest-icon
 ## Author: LanceDH
-## Version: 12.1.05
+## Version: 12.1.06
 ## SavedVariables: BWQDB
 
 ## Category: Quests
